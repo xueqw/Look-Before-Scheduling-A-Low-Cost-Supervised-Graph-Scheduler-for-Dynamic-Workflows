@@ -57,12 +57,30 @@ If PyTorch is already installed, install only the project runtime packages:
 .\.venv\Scripts\python.exe -m pip install -r requirements-supervised.txt
 ```
 
+For a CPU-only Linux setup:
+
+```bash
+python3.11 -m venv .venv
+./.venv/bin/python -m pip install --upgrade pip setuptools wheel
+./.venv/bin/python -m pip install -r requirements-supervised-torch-cpu.txt
+./.venv/bin/python -m pip install -r requirements-supervised-runtime.txt
+```
+
+If `python3.11` is not available, install Python 3.11 first or replace it with
+the local Python 3.11 executable.
+
 ## Quick Smoke Test
 
 Run one supervised update on the `6x4_5.4` scenario:
 
 ```powershell
 .\.venv\Scripts\python.exe train_supervised.py --device cpu --teacher sdl --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --lr_a 0.0001 --log_interval 1 --max_updates 1
+```
+
+Linux:
+
+```bash
+./.venv/bin/python train_supervised.py --device cpu --teacher sdl --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --lr_a 0.0001 --log_interval 1 --max_updates 1
 ```
 
 The script reads teacher memory directly from:
@@ -94,6 +112,12 @@ For example, to train GATv2+SDL on `6x4_5.4`:
 .\.venv\Scripts\python.exe train_supervised.py --device cpu --teacher sdl --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --lr_a 0.0001 --batch_size 64 --max_updates 5 --algo_seed 3
 ```
 
+Linux:
+
+```bash
+./.venv/bin/python train_supervised.py --device cpu --teacher sdl --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --lr_a 0.0001 --batch_size 64 --max_updates 5 --algo_seed 3
+```
+
 To run the HEFT-supervised counterpart:
 
 ```powershell
@@ -110,6 +134,12 @@ can be evaluated without retraining. For example, to evaluate the packaged
 
 ```powershell
 .\.venv\Scripts\python.exe evaluate_actor.py --device cpu --teacher sdl --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --algo_seed 3 --test_num 100
+```
+
+Linux:
+
+```bash
+./.venv/bin/python evaluate_actor.py --device cpu --teacher sdl --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --algo_seed 3 --test_num 100
 ```
 
 For a quick local check on CPU, use `--test_num 1`; full CPU evaluation can take
