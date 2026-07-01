@@ -1,0 +1,5 @@
+torch_geometric
+numpy<2
+pandas
+gym
+networkx

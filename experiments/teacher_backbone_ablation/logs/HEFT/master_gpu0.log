@@ -1,0 +1,47 @@
+[Tue Jun 23 12:09:02 AM CST 2026] === GPU0 grid start: 5_5_5.4 5_5_9 ===
+[Tue Jun 23 12:09:02 AM CST 2026] [SKIP 5_5_5.4_gat_seed3] already have /home/xue/GOODRL_teacher/logs/snapshots_authmem/a_5_5_0.0015_heft_gat_seed3_authmem.pth
+[Tue Jun 23 12:09:02 AM CST 2026] [RUN 5_5_5.4_gat_seed5] start
+[Tue Jun 23 01:15:59 AM CST 2026] [DONE 5_5_5.4_gat_seed5] heft_base=521.876 best=428.957 saved=yes
+[Tue Jun 23 01:15:59 AM CST 2026] [RUN 5_5_5.4_gat_seed6] start
+[Tue Jun 23 02:22:38 AM CST 2026] [DONE 5_5_5.4_gat_seed6] heft_base=521.876 best=447.738 saved=yes
+[Tue Jun 23 02:22:38 AM CST 2026] [RUN 5_5_5.4_gatv2_seed3] start
+[Tue Jun 23 03:34:19 AM CST 2026] [DONE 5_5_5.4_gatv2_seed3] heft_base=521.876 best=437.977 saved=yes
+[Tue Jun 23 03:34:19 AM CST 2026] [RUN 5_5_5.4_gatv2_seed5] start
+[Tue Jun 23 04:44:23 AM CST 2026] [DONE 5_5_5.4_gatv2_seed5] heft_base=521.876 best=424.234 saved=yes
+[Tue Jun 23 04:44:23 AM CST 2026] [RUN 5_5_5.4_gatv2_seed6] start
+[Tue Jun 23 05:51:11 AM CST 2026] [DONE 5_5_5.4_gatv2_seed6] heft_base=521.876 best=420.649 saved=yes
+[Tue Jun 23 05:51:11 AM CST 2026] [RUN 5_5_9_gat_seed3] start
+[Tue Jun 23 07:02:26 AM CST 2026] [DONE 5_5_9_gat_seed3] heft_base=490.541 best=434.765 saved=yes
+[Tue Jun 23 07:02:26 AM CST 2026] [RUN 5_5_9_gat_seed5] start
+[Tue Jun 23 08:08:52 AM CST 2026] [DONE 5_5_9_gat_seed5] heft_base=490.541 best=443.503 saved=yes
+[Tue Jun 23 08:08:52 AM CST 2026] [RUN 5_5_9_gat_seed6] start
+[Tue Jun 23 09:15:55 AM CST 2026] [DONE 5_5_9_gat_seed6] heft_base=490.541 best=442.774 saved=yes
+[Tue Jun 23 09:15:55 AM CST 2026] [RUN 5_5_9_gatv2_seed3] start
+[Tue Jun 23 10:27:34 AM CST 2026] [DONE 5_5_9_gatv2_seed3] heft_base=490.541 best=442.916 saved=yes
+[Tue Jun 23 10:27:34 AM CST 2026] [RUN 5_5_9_gatv2_seed5] start
+[Tue Jun 23 11:37:58 AM CST 2026] [DONE 5_5_9_gatv2_seed5] heft_base=490.541 best=438.302 saved=yes
+[Tue Jun 23 11:37:58 AM CST 2026] [RUN 5_5_9_gatv2_seed6] start
+[Tue Jun 23 12:46:48 PM CST 2026] [DONE 5_5_9_gatv2_seed6] heft_base=490.541 best=436.467 saved=yes
+[Tue Jun 23 12:46:48 PM CST 2026] === GPU0 grid complete ===
+[Wed Jun 24 08:04:51 PM CST 2026] === GPU0 grid start: 5_5_5.4 5_5_9 6_4_5.4 6_4_9 ===
+[Wed Jun 24 08:04:51 PM CST 2026] [RUN 5_5_5.4_gat_seed4] start
+[Wed Jun 24 09:10:57 PM CST 2026] [DONE 5_5_5.4_gat_seed4] heft_base=521.876 best=511.705 saved=yes
+[Wed Jun 24 09:10:57 PM CST 2026] [RUN 5_5_5.4_gatv2_seed4] start
+[Wed Jun 24 10:17:10 PM CST 2026] [DONE 5_5_5.4_gatv2_seed4] heft_base=521.876 best=423.758 saved=yes
+[Wed Jun 24 10:17:10 PM CST 2026] [RUN 5_5_9_gat_seed4] start
+[Wed Jun 24 11:24:44 PM CST 2026] [DONE 5_5_9_gat_seed4] heft_base=490.541 best=466.547 saved=yes
+[Wed Jun 24 11:24:44 PM CST 2026] [RUN 5_5_9_gatv2_seed4] start
+[Thu Jun 25 12:34:22 AM CST 2026] [DONE 5_5_9_gatv2_seed4] heft_base=490.541 best=436.733 saved=yes
+[Thu Jun 25 12:34:22 AM CST 2026] [6_4_5.4] canonical -> LEGACY, n=14253
+[Thu Jun 25 12:34:22 AM CST 2026] [RUN 6_4_5.4_gat_seed4] start
+[Thu Jun 25 01:41:42 AM CST 2026] [DONE 6_4_5.4_gat_seed4] heft_base=398.002 best=301.473 saved=yes
+[Thu Jun 25 01:41:42 AM CST 2026] [RUN 6_4_5.4_gatv2_seed4] start
+[Thu Jun 25 02:49:54 AM CST 2026] [DONE 6_4_5.4_gatv2_seed4] heft_base=398.002 best=297.327 saved=yes
+[Thu Jun 25 02:49:54 AM CST 2026] [6_4_5.4] canonical restored
+[Thu Jun 25 02:49:54 AM CST 2026] [6_4_9] canonical -> LEGACY, n=14253
+[Thu Jun 25 02:49:54 AM CST 2026] [RUN 6_4_9_gat_seed4] start
+[Thu Jun 25 03:58:07 AM CST 2026] [DONE 6_4_9_gat_seed4] heft_base=363.599 best=312.386 saved=yes
+[Thu Jun 25 03:58:07 AM CST 2026] [RUN 6_4_9_gatv2_seed4] start
+[Thu Jun 25 05:06:18 AM CST 2026] [DONE 6_4_9_gatv2_seed4] heft_base=363.599 best=308.517 saved=yes
+[Thu Jun 25 05:06:18 AM CST 2026] [6_4_9] canonical restored
+[Thu Jun 25 05:06:18 AM CST 2026] === GPU0 grid complete ===

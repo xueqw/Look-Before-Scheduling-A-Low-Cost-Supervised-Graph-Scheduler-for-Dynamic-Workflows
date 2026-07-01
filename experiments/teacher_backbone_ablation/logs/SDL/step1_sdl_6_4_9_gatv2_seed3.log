@@ -1,0 +1,15 @@
+[teacher] Using PEFT_S memory: ./validation_data/PEFT_S/PEFT_S_memory_500_6_4_0.0025.pkl
+Vlidation at HEFT: mean_flowtime_deterministic: 363.599+/-54.010	 time_elapsed: 0.091
+Vlidation at update-0: mean_flowtime_deterministic: 105286.679+/-31455.417	 record: 105286.679	 time_elapsed: 0.286
+Episode-1: p_loss: 3.174	 e_loss: 3.130	 time_elapsed: 0.29
+Vlidation at update-1: mean_flowtime_deterministic: 6330.175+/-2564.895	 record: 6330.175	 time_elapsed: 0.430
+Episode-2: p_loss: 3.140	 e_loss: 2.050	 time_elapsed: 0.43
+Vlidation at update-2: mean_flowtime_deterministic: 6378.263+/-2765.032	 record: 6330.175	 time_elapsed: 0.573
+Episode-3: p_loss: 3.099	 e_loss: 1.443	 time_elapsed: 0.57
+Vlidation at update-3: mean_flowtime_deterministic: 354.159+/-79.127	 record: 354.159	 time_elapsed: 0.682
+Episode-4: p_loss: 3.049	 e_loss: 1.062	 time_elapsed: 0.68
+Vlidation at update-4: mean_flowtime_deterministic: 301.941+/-48.130	 record: 301.941	 time_elapsed: 0.790
+Episode-5: p_loss: 3.041	 e_loss: 0.974	 time_elapsed: 0.79
+Vlidation at update-5: mean_flowtime_deterministic: 301.207+/-49.687	 record: 301.207	 time_elapsed: 0.898
+Test at best-record actor: mean_flowtime_deterministic: 303.498+/-64.758	 test_instances: 100	 time_elapsed: 1.255
+>>>Overall Runtime is  1.2551958700021109  hours

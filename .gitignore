@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local environments and IDEs
+.venv/
+.idea/
+
+# Runtime outputs
+outputs/
+
+# OS/editor files
+.DS_Store
+*.swp
+
+# Temporary checkpoints from local experiments
+checkpoints*/

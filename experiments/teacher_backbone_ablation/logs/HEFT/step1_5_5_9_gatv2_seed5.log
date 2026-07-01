@@ -1,0 +1,15 @@
+[teacher] Using HEFT memory: ./validation_data/HEFT/HEFT_memory_500_5_5_0.0025.pkl
+Vlidation at HEFT: mean_flowtime_deterministic: 490.541+/-67.448	 time_elapsed: 0.091
+Vlidation at update-0: mean_flowtime_deterministic: 82737.415+/-4998.159	 record: 82737.415	 time_elapsed: 0.272
+Episode-1: p_loss: 3.217	 e_loss: 3.215	 time_elapsed: 0.27
+Vlidation at update-1: mean_flowtime_deterministic: 1105.515+/-229.413	 record: 1105.515	 time_elapsed: 0.383
+Episode-2: p_loss: 3.186	 e_loss: 2.536	 time_elapsed: 0.38
+Vlidation at update-2: mean_flowtime_deterministic: 445.395+/-73.010	 record: 445.395	 time_elapsed: 0.491
+Episode-3: p_loss: 3.160	 e_loss: 1.548	 time_elapsed: 0.49
+Vlidation at update-3: mean_flowtime_deterministic: 442.331+/-73.237	 record: 442.331	 time_elapsed: 0.600
+Episode-4: p_loss: 3.157	 e_loss: 1.381	 time_elapsed: 0.60
+Vlidation at update-4: mean_flowtime_deterministic: 438.302+/-71.323	 record: 438.302	 time_elapsed: 0.708
+Episode-5: p_loss: 3.155	 e_loss: 1.300	 time_elapsed: 0.71
+Vlidation at update-5: mean_flowtime_deterministic: 440.638+/-72.852	 record: 438.302	 time_elapsed: 0.816
+Test at best-record actor: mean_flowtime_deterministic: 443.206+/-95.726	 test_instances: 100	 time_elapsed: 1.173
+>>>Overall Runtime is  1.1729809142483605  hours

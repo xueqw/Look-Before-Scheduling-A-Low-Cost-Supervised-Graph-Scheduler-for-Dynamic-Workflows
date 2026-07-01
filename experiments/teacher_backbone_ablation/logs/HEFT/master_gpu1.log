@@ -1,0 +1,30 @@
+[Mon Jun 22 11:29:34 PM CST 2026] === GPU1 grid start: 6_4_5.4 6_4_9 ===
+[Mon Jun 22 11:29:34 PM CST 2026] [6_4_5.4] canonical -> LEGACY, n=14253
+[Mon Jun 22 11:29:34 PM CST 2026] [RUN 6_4_5.4_gat_seed3] start
+[Tue Jun 23 12:41:19 AM CST 2026] [DONE 6_4_5.4_gat_seed3] heft_base=398.002 best=297.180 saved=yes
+[Tue Jun 23 12:41:19 AM CST 2026] [RUN 6_4_5.4_gat_seed5] start
+[Tue Jun 23 01:47:23 AM CST 2026] [DONE 6_4_5.4_gat_seed5] heft_base=398.002 best=298.518 saved=yes
+[Tue Jun 23 01:47:23 AM CST 2026] [RUN 6_4_5.4_gat_seed6] start
+[Tue Jun 23 02:54:19 AM CST 2026] [DONE 6_4_5.4_gat_seed6] heft_base=398.002 best=305.059 saved=yes
+[Tue Jun 23 02:54:19 AM CST 2026] [RUN 6_4_5.4_gatv2_seed3] start
+[Tue Jun 23 04:05:00 AM CST 2026] [DONE 6_4_5.4_gatv2_seed3] heft_base=398.002 best=298.141 saved=yes
+[Tue Jun 23 04:05:00 AM CST 2026] [RUN 6_4_5.4_gatv2_seed5] start
+[Tue Jun 23 05:15:29 AM CST 2026] [DONE 6_4_5.4_gatv2_seed5] heft_base=398.002 best=298.165 saved=yes
+[Tue Jun 23 05:15:29 AM CST 2026] [RUN 6_4_5.4_gatv2_seed6] start
+[Tue Jun 23 06:21:42 AM CST 2026] [DONE 6_4_5.4_gatv2_seed6] heft_base=398.002 best=291.263 saved=yes
+[Tue Jun 23 06:21:42 AM CST 2026] [6_4_5.4] canonical restored
+[Tue Jun 23 06:21:42 AM CST 2026] [6_4_9] canonical -> LEGACY, n=14253
+[Tue Jun 23 06:21:42 AM CST 2026] [RUN 6_4_9_gat_seed3] start
+[Tue Jun 23 07:32:38 AM CST 2026] [DONE 6_4_9_gat_seed3] heft_base=363.599 best=311.494 saved=yes
+[Tue Jun 23 07:32:38 AM CST 2026] [RUN 6_4_9_gat_seed5] start
+[Tue Jun 23 08:39:12 AM CST 2026] [DONE 6_4_9_gat_seed5] heft_base=363.599 best=310.499 saved=yes
+[Tue Jun 23 08:39:12 AM CST 2026] [RUN 6_4_9_gat_seed6] start
+[Tue Jun 23 09:47:32 AM CST 2026] [DONE 6_4_9_gat_seed6] heft_base=363.599 best=312.090 saved=yes
+[Tue Jun 23 09:47:32 AM CST 2026] [RUN 6_4_9_gatv2_seed3] start
+[Tue Jun 23 10:58:34 AM CST 2026] [DONE 6_4_9_gatv2_seed3] heft_base=363.599 best=316.605 saved=yes
+[Tue Jun 23 10:58:34 AM CST 2026] [RUN 6_4_9_gatv2_seed5] start
+[Tue Jun 23 12:09:10 PM CST 2026] [DONE 6_4_9_gatv2_seed5] heft_base=363.599 best=310.684 saved=yes
+[Tue Jun 23 12:09:10 PM CST 2026] [RUN 6_4_9_gatv2_seed6] start
+[Tue Jun 23 01:16:29 PM CST 2026] [DONE 6_4_9_gatv2_seed6] heft_base=363.599 best=309.207 saved=yes
+[Tue Jun 23 01:16:29 PM CST 2026] [6_4_9] canonical restored
+[Tue Jun 23 01:16:29 PM CST 2026] === GPU1 grid complete ===

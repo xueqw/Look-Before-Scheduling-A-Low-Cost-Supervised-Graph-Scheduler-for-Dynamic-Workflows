@@ -1,0 +1,30 @@
+[Tue Jun 23 03:42:39 PM CST 2026] === SDL-relabel GPU0: 5_5_5.4 5_5_9 ===
+[Tue Jun 23 03:42:39 PM CST 2026] [5_5_5.4] PEFT_S canonical -> relabel(authmem), n=14253
+[Tue Jun 23 03:42:39 PM CST 2026] [RUN 5_5_5.4_gat_seed3] start
+[Tue Jun 23 04:54:56 PM CST 2026] [DONE 5_5_5.4_gat_seed3] heft_base=521.876 best=421.083 saved=yes
+[Tue Jun 23 04:54:56 PM CST 2026] [RUN 5_5_5.4_gat_seed5] start
+[Tue Jun 23 06:02:29 PM CST 2026] [DONE 5_5_5.4_gat_seed5] heft_base=521.876 best=423.976 saved=yes
+[Tue Jun 23 06:02:29 PM CST 2026] [RUN 5_5_5.4_gat_seed6] start
+[Tue Jun 23 07:10:16 PM CST 2026] [DONE 5_5_5.4_gat_seed6] heft_base=521.876 best=423.145 saved=yes
+[Tue Jun 23 07:10:16 PM CST 2026] [RUN 5_5_5.4_gatv2_seed3] start
+[Tue Jun 23 08:22:44 PM CST 2026] [DONE 5_5_5.4_gatv2_seed3] heft_base=521.876 best=432.747 saved=yes
+[Tue Jun 23 08:22:44 PM CST 2026] [RUN 5_5_5.4_gatv2_seed5] start
+[Tue Jun 23 09:34:57 PM CST 2026] [DONE 5_5_5.4_gatv2_seed5] heft_base=521.876 best=428.541 saved=yes
+[Tue Jun 23 09:34:57 PM CST 2026] [RUN 5_5_5.4_gatv2_seed6] start
+[Tue Jun 23 10:45:11 PM CST 2026] [DONE 5_5_5.4_gatv2_seed6] heft_base=521.876 best=425.086 saved=yes
+[Tue Jun 23 10:45:11 PM CST 2026] [5_5_5.4] PEFT_S canonical restored
+[Tue Jun 23 10:45:11 PM CST 2026] [5_5_9] PEFT_S canonical -> relabel(authmem), n=14253
+[Tue Jun 23 10:45:11 PM CST 2026] [RUN 5_5_9_gat_seed3] start
+[Wed Jun 24 12:01:09 AM CST 2026] [DONE 5_5_9_gat_seed3] heft_base=490.541 best=461.298 saved=yes
+[Wed Jun 24 12:01:09 AM CST 2026] [RUN 5_5_9_gat_seed5] start
+[Wed Jun 24 01:10:12 AM CST 2026] [DONE 5_5_9_gat_seed5] heft_base=490.541 best=436.543 saved=yes
+[Wed Jun 24 01:10:12 AM CST 2026] [RUN 5_5_9_gat_seed6] start
+[Wed Jun 24 02:20:53 AM CST 2026] [DONE 5_5_9_gat_seed6] heft_base=490.541 best=444.145 saved=yes
+[Wed Jun 24 02:20:53 AM CST 2026] [RUN 5_5_9_gatv2_seed3] start
+[Wed Jun 24 03:36:32 AM CST 2026] [DONE 5_5_9_gatv2_seed3] heft_base=490.541 best=452.021 saved=yes
+[Wed Jun 24 03:36:32 AM CST 2026] [RUN 5_5_9_gatv2_seed5] start
+[Wed Jun 24 04:51:04 AM CST 2026] [DONE 5_5_9_gatv2_seed5] heft_base=490.541 best=437.622 saved=yes
+[Wed Jun 24 04:51:04 AM CST 2026] [RUN 5_5_9_gatv2_seed6] start
+[Wed Jun 24 06:03:16 AM CST 2026] [DONE 5_5_9_gatv2_seed6] heft_base=490.541 best=437.564 saved=yes
+[Wed Jun 24 06:03:16 AM CST 2026] [5_5_9] PEFT_S canonical restored
+[Wed Jun 24 06:03:16 AM CST 2026] === SDL-relabel GPU0 complete ===
