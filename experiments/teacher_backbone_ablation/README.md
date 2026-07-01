@@ -57,14 +57,8 @@ arguments before loading it, especially:
 
 For example:
 
-```powershell
-.\.venv\Scripts\python.exe evaluate_actor.py --device cpu --teacher sdl --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --algo_seed 3 --test_num 100
-```
-
-Linux:
-
 ```bash
-./.venv/bin/python evaluate_actor.py --device cpu --teacher sdl --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --algo_seed 3 --test_num 100
+python evaluate_actor.py --device cpu --teacher sdl --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --algo_seed 3 --test_num 100
 ```
 
 Use `--test_num 1` for a quick local CPU check.

@@ -39,48 +39,33 @@ experiments/teacher_backbone_ablation/
 
 ## Requirements
 
-Use Python 3.11. For a CPU-only Windows setup:
-
-```powershell
-py -3.11 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install --upgrade pip setuptools wheel
-.\.venv\Scripts\python.exe -m pip install -r requirements-supervised-torch-cpu.txt
-.\.venv\Scripts\python.exe -m pip install -r requirements-supervised-runtime.txt
-```
-
-If the Python launcher is not available, replace `py -3.11` with the local
-Python 3.11 executable, for example `python`.
-
-If PyTorch is already installed, install only the project runtime packages:
-
-```powershell
-.\.venv\Scripts\python.exe -m pip install -r requirements-supervised.txt
-```
-
-For a CPU-only Linux setup:
+Use Python 3.11 in an isolated conda environment. The same commands work on
+Windows, Linux, and macOS after conda is installed:
 
 ```bash
-python3.11 -m venv .venv
-./.venv/bin/python -m pip install --upgrade pip setuptools wheel
-./.venv/bin/python -m pip install -r requirements-supervised-torch-cpu.txt
-./.venv/bin/python -m pip install -r requirements-supervised-runtime.txt
+conda create -n sdl-scheduler python=3.11 -y
+conda activate sdl-scheduler
+python -m pip install --upgrade pip setuptools wheel
+python -m pip install -r requirements-supervised-torch-cpu.txt
+python -m pip install -r requirements-supervised-runtime.txt
 ```
 
-If `python3.11` is not available, install Python 3.11 first or replace it with
-the local Python 3.11 executable.
+If PyTorch is already installed in the active conda environment, install only
+the project runtime packages:
+
+```bash
+python -m pip install -r requirements-supervised.txt
+```
+
+All commands below assume that `conda activate sdl-scheduler` has already been
+run in the current shell.
 
 ## Quick Smoke Test
 
 Run one supervised update on the `6x4_5.4` scenario:
 
-```powershell
-.\.venv\Scripts\python.exe train_supervised.py --device cpu --teacher sdl --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --lr_a 0.0001 --log_interval 1 --max_updates 1
-```
-
-Linux:
-
 ```bash
-./.venv/bin/python train_supervised.py --device cpu --teacher sdl --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --lr_a 0.0001 --log_interval 1 --max_updates 1
+python train_supervised.py --device cpu --teacher sdl --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --lr_a 0.0001 --log_interval 1 --max_updates 1
 ```
 
 The script reads teacher memory directly from:
@@ -108,20 +93,14 @@ The paper evaluates four scenarios:
 
 For example, to train GATv2+SDL on `6x4_5.4`:
 
-```powershell
-.\.venv\Scripts\python.exe train_supervised.py --device cpu --teacher sdl --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --lr_a 0.0001 --batch_size 64 --max_updates 5 --algo_seed 3
-```
-
-Linux:
-
 ```bash
-./.venv/bin/python train_supervised.py --device cpu --teacher sdl --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --lr_a 0.0001 --batch_size 64 --max_updates 5 --algo_seed 3
+python train_supervised.py --device cpu --teacher sdl --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --lr_a 0.0001 --batch_size 64 --max_updates 5 --algo_seed 3
 ```
 
 To run the HEFT-supervised counterpart:
 
-```powershell
-.\.venv\Scripts\python.exe train_supervised.py --device cpu --teacher heft --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --lr_a 0.0001 --batch_size 64 --max_updates 5 --algo_seed 3
+```bash
+python train_supervised.py --device cpu --teacher heft --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --lr_a 0.0001 --batch_size 64 --max_updates 5 --algo_seed 3
 ```
 
 Use `--gnn_version gat` for the GAT backbone.
@@ -132,14 +111,8 @@ The trained actors packaged under `experiments/teacher_backbone_ablation/models/
 can be evaluated without retraining. For example, to evaluate the packaged
 `SDL + GATv2` actor for `6x4_5.4`, seed `3`:
 
-```powershell
-.\.venv\Scripts\python.exe evaluate_actor.py --device cpu --teacher sdl --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --algo_seed 3 --test_num 100
-```
-
-Linux:
-
 ```bash
-./.venv/bin/python evaluate_actor.py --device cpu --teacher sdl --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --algo_seed 3 --test_num 100
+python evaluate_actor.py --device cpu --teacher sdl --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --algo_seed 3 --test_num 100
 ```
 
 For a quick local check on CPU, use `--test_num 1`; full CPU evaluation can take
@@ -153,6 +126,6 @@ experiments/teacher_backbone_ablation/models/{HEFT,SDL}/{scenario}/{gat,gatv2}_s
 
 You can also point to a checkpoint explicitly:
 
-```powershell
-.\.venv\Scripts\python.exe evaluate_actor.py --device cpu --teacher sdl --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --model_path experiments\teacher_backbone_ablation\models\SDL\6x4_5.4\gatv2_seed3.pth
+```bash
+python evaluate_actor.py --device cpu --teacher sdl --gnn_version gatv2 --vm_types 6 --each_vm_type_num 4 --arr_rate 5.4 --model_path experiments/teacher_backbone_ablation/models/SDL/6x4_5.4/gatv2_seed3.pth
 ```
